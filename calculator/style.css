@@ -1,0 +1,137 @@
+:root {
+  --bg: #ffffff;
+  --panel: #2196f3;
+  --display: #ecf3fb;
+  --text: #ffffff;
+  --btn: #1565c0;
+  --btn-hover: #19d279;
+  --op: #1951d2;
+  --op-hover: #19d279;
+  --eq: #1565c0;
+  --eq-hover: #388e3c;
+  --fn: #1565c0;
+  --fn-hover: #19d279;
+  --shadow: 0 8px 20px rgba(0,0,0,0.2);
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background: #ffffff;
+  padding: 18px;
+}
+
+.page {
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.calculator {
+  width: min(460px, 100%);
+  background: #2196f3;
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.display {
+  background: var(--display);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.display__input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: black;
+  text-align: right;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.display__input::placeholder {
+  color: transparent;
+}
+
+.buttons {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 12px;
+  height: 70px;
+  font-size: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  background: var(--btn);
+}
+
+.btn:hover {
+  background: var(--btn-hover);
+}
+
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.btn--op {
+  background: var(--op);
+}
+
+.btn--op:hover {
+  background: var(--op-hover);
+}
+
+.btn--eq {
+  background: var(--eq);
+}
+
+.btn--eq:hover {
+  background: var(--eq-hover);
+}
+
+.btn--fn {
+  background: var(--fn);
+}
+
+.btn--fn:hover {
+  background: var(--fn-hover);
+}
+
+.btn--zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+  .calculator {
+    padding: 12px;
+  }
+  .buttons {
+    gap: 8px;
+  }
+  .btn {
+    border-radius: 12px;
+    padding: 12px 8px;
+    font-size: 16px;
+  }
+  .display__input {
+    font-size: 22px;
+  }
+}
+

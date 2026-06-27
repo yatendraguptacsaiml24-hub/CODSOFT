@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nike Inspired Running Shoes</title>
+  <meta name="description" content="Premium running shoes landing page inspired by Nike. Responsive, modern UI, animations, and shopping interactions." />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header / Nav -->
+  <header class="header" data-header>
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">●</span>
+        <span class="brand-name">RUN•KICKS</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#new-collection">New Collection</a>
+        <a class="nav-link" href="#men">Men</a>
+        <a class="nav-link" href="#women">Women</a>
+        <a class="nav-link" href="#sports">Sports</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" aria-label="Search" id="searchBtn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Wishlist" id="wishlistBtn">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn" type="button" aria-label="Cart" id="cartBtn">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn" type="button" aria-label="Toggle dark/light" id="themeToggle">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" id="menuBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#new-collection">New Collection</a>
+        <a class="nav-link" href="#men">Men</a>
+        <a class="nav-link" href="#women">Women</a>
+        <a class="nav-link" href="#sports">Sports</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <!-- Search panel -->
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container search-inner">
+        <form id="searchForm" class="search-form" autocomplete="off">
+          <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+          <input id="searchInput" type="search" placeholder="Search shoes..." aria-label="Search shoes" />
+          <button class="btn btn-secondary" type="submit">Search</button>
+          <button class="icon-btn" type="button" aria-label="Close search" id="searchClose">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </form>
+        <div id="searchResults" class="search-results" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-left reveal">
+          <div class="pill">New Collection</div>
+          <h1 class="hero-title">Run farther in <span class="accent">Nike inspired</span> comfort</h1>
+          <p class="hero-desc">
+            Lightweight cushioning, breathable fabric, and responsive energy return—built for everyday training and race day.
+          </p>
+          <div class="hero-price-row">
+            <div class="price-block">
+              <div class="label">Starting at</div>
+              <div class="price"><span>$</span>89.00</div>
+            </div>
+
+            <div class="rating-mini" aria-label="Average rating">
+              <div class="stars" aria-hidden="true">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+              </div>
+              <div class="rating-text"><strong>4.6</strong> / 5</div>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <button class="btn btn-primary" type="button" id="buyNowHero">
+              Buy Now
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+            <a class="btn btn-secondary" href="#featured">Explore Collection</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item"><i class="fa-solid fa-truck-fast"></i><span>Free Shipping</span></div>
+            <div class="trust-item"><i class="fa-solid fa-shield-heart"></i><span>30-Day Returns</span></div>
+            <div class="trust-item"><i class="fa-solid fa-bolt"></i><span>Energy Return</span></div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="shoe-stage" aria-hidden="true">
+            <div class="discount-badge">-20%</div>
+            <div class="rating-card glass">
+              <div class="rating-card-top">
+                <div class="chip"><i class="fa-solid fa-fire"></i> Trending</div>
+                <div class="muted">Today only</div>
+              </div>
+              <div class="rating-card-stars" aria-hidden="true">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <div class="rating-card-bottom">
+                <div class="big">4.9</div>
+                <div class="small">Avg. Rating</div>
+              </div>
+            </div>
+
+            <div class="shoe-float">
+              <img class="shoe-img" src="assets/shoe-black.png" alt="Running shoe" />
+            </div>
+
+            <div class="circle c1"></div>
+            <div class="circle c2"></div>
+            <div class="circle c3"></div>
+          </div>
+
+          <div class="color-switcher" aria-label="Choose color">
+            <div class="cs-title">Choose color</div>
+            <div class="swatches" role="radiogroup" aria-label="Shoe colors" id="heroSwatches">
+              <label class="swatch" data-color="black" aria-label="Black">
+                <input type="radio" name="hero-color" value="black" checked />
+                <span class="dot dot-black"></span>
+              </label>
+              <label class="swatch" data-color="red" aria-label="Red">
+                <input type="radio" name="hero-color" value="red" />
+                <span class="dot dot-red"></span>
+              </label>
+              <label class="swatch" data-color="blue" aria-label="Blue">
+                <input type="radio" name="hero-color" value="blue" />
+                <span class="dot dot-blue"></span>
+              </label>
+              <label class="swatch" data-color="white" aria-label="White">
+                <input type="radio" name="hero-color" value="white" />
+                <span class="dot dot-white"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners" aria-label="Brand partners">
+      <div class="container partners-row">
+        <div class="partner"><img src="assets/icons/adidas.svg" alt="Adidas" onerror="this.style.display='none'" /></div>
+        <div class="partner"><img src="assets/icons/puma.svg" alt="Puma" onerror="this.style.display='none'" /></div>
+        <div class="partner"><img src="assets/icons/reebok.svg" alt="Reebok" onerror="this.style.display='none'" /></div>
+        <div class="partner"><img src="assets/icons/under-armour.svg" alt="Under Armour" onerror="this.style.display='none'" /></div>
+        <div class="partner"><img src="assets/icons/new-balance.svg" alt="New Balance" onerror="this.style.display='none'" /></div>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="section" id="new-collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Featured Categories</h2>
+          <p>Pick your style—built for different terrains and training needs.</p>
+        </div>
+
+        <div class="grid-cats reveal">
+          <article class="cat-card">
+            <img src="assets/gallery1.jpg" alt="Running" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Running</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="assets/gallery2.jpg" alt="Basketball" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Basketball</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="assets/gallery3.jpg" alt="Training" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Training</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="assets/gallery1.jpg" alt="Lifestyle" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Lifestyle</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="assets/gallery2.jpg" alt="Football" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Football</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+          <article class="cat-card">
+            <img src="assets/gallery3.jpg" alt="Hiking" onerror="this.style.display='none'" />
+            <div class="cat-body">
+              <h3>Hiking</h3>
+              <a class="link-btn" href="#featured">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Selling Shoes -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Best Selling Shoes</h2>
+          <p>Hover to preview. Add to cart with a smooth animation.</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- JS renders products -->
+        </div>
+
+        <div class="cta-center reveal">
+          <a class="btn btn-secondary" href="#contact">Need help choosing?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why" id="men">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Why Choose Our Shoes</h2>
+          <p>Built with performance and comfort in mind.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <div class="feature-card"><i class="fa-solid fa-leaf"></i><h3>Lightweight</h3><p>Feel fast without distractions.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-wind"></i><h3>Breathable Material</h3><p>Airflow where you need it.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-couch"></i><h3>Comfort Cushion</h3><p>Soft landings for daily miles.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-droplet"></i><h3>Waterproof</h3><p>Stay ready in unpredictable weather.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-certificate"></i><h3>Premium Quality</h3><p>Durable materials, long-lasting support.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-infinity"></i><h3>Long Lasting</h3><p>Designed to keep performing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section tech" id="women">
+      <div class="container tech-grid">
+        <div class="tech-left reveal">
+          <div class="tech-image">
+            <img src="assets/hero-shoe.png" alt="Shoe technology" onerror="this.style.display='none'" />
+          </div>
+        </div>
+        <div class="tech-right reveal">
+          <div class="pill pill-soft"><i class="fa-solid fa-microchip"></i> Performance Technology</div>
+          <h2>Designed to move with every stride</h2>
+          <div class="tech-list">
+            <div class="tech-item"><i class="fa-solid fa-snowflake"></i><div><strong>Air Cushion</strong><span> for smoother landings</span></div></div>
+            <div class="tech-item"><i class="fa-solid fa-bolt"></i><div><strong>Energy Return</strong><span> boosts your forward drive</span></div></div>
+            <div class="tech-item"><i class="fa-solid fa-shield"></i><div><strong>Shock Absorption</strong><span> reduces impact pressure</span></div></div>
+            <div class="tech-item"><i class="fa-solid fa-feather"></i><div><strong>Flexible Sole</strong><span> keeps your foot moving naturally</span></div></div>
+            <div class="tech-item"><i class="fa-solid fa-gem"></i><div><strong>Premium Fabric</strong><span> durable comfort all day</span></div></div>
+          </div>
+          <div class="tech-actions">
+            <button class="btn btn-primary" type="button" id="learnMoreBtn">Learn More</button>
+            <a class="btn btn-secondary" href="#reviews">See Reviews</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Slider -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Customer Reviews</h2>
+          <p>Real people. Real comfort. Real results.</p>
+        </div>
+
+        <div class="reviews" aria-label="Reviews">
+          <button class="slider-btn" type="button" id="prevReview" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="review-track" id="reviewTrack">
+            <!-- JS renders cards -->
+          </div>
+          <button class="slider-btn" type="button" id="nextReview" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="dots" id="reviewDots" aria-label="Review navigation"></div>
+      </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="section offer" id="sports">
+      <div class="container offer-wrap">
+        <div class="offer-left reveal">
+          <h2>Flat 30% OFF on New Arrivals</h2>
+          <p>Use code <strong>RUN30</strong> at checkout. Limited time deal for all runners.</p>
+          <div class="offer-actions">
+            <button class="btn btn-primary" type="button" id="shopOffer">Shop Now</button>
+            <a class="btn btn-secondary" href="#featured">Browse Best Sellers</a>
+          </div>
+        </div>
+        <div class="offer-right reveal">
+          <div class="countdown glass">
+            <div class="countdown-title">Ends in</div>
+            <div class="countdown-grid" role="timer" aria-live="polite">
+              <div class="time-block"><div class="num" id="cdDays">00</div><div class="lbl">Days</div></div>
+              <div class="time-block"><div class="num" id="cdHours">00</div><div class="lbl">Hours</div></div>
+              <div class="time-block"><div class="num" id="cdMins">00</div><div class="lbl">Mins</div></div>
+              <div class="time-block"><div class="num" id="cdSecs">00</div><div class="lbl">Secs</div></div>
+            </div>
+          </div>
+          <div class="offer-shoe" aria-hidden="true">
+            <img src="assets/shoe-red.png" alt="Discount shoe" onerror="this.style.display='none'" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Run in Style</h2>
+          <p>From gym sessions to street miles—see the lifestyle gallery.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="g-item"><img src="assets/gallery1.jpg" alt="Athlete running" onerror="this.style.display='none'" /><figcaption><span>Athlete Running</span></figcaption></figure>
+          <figure class="g-item"><img src="assets/gallery2.jpg" alt="Gym workout" onerror="this.style.display='none'" /><figcaption><span>Gym Workout</span></figcaption></figure>
+          <figure class="g-item"><img src="assets/gallery3.jpg" alt="Outdoor running" onerror="this.style.display='none'" /><figcaption><span>Outdoor Running</span></figcaption></figure>
+          <figure class="g-item"><img src="assets/gallery1.jpg" alt="Street fashion" onerror="this.style.display='none'" /><figcaption><span>Street Fashion</span></figcaption></figure>
+          <figure class="g-item"><img src="assets/gallery2.jpg" alt="Sports event" onerror="this.style.display='none'" /><figcaption><span>Sports Event</span></figcaption></figure>
+          <figure class="g-item"><img src="assets/gallery3.jpg" alt="Shoe close-up" onerror="this.style.display='none'" /><figcaption><span>Close-up</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>FAQ</h2>
+          <p>Everything you need to know before you buy.</p>
+        </div>
+
+        <div class="faq reveal" id="faqList">
+          <details class="faq-item" open>
+            <summary><span>What sizes are available?</span></summary>
+            <p>We offer sizes from US 6 to US 12.5 (half sizes included).</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Do you offer free shipping?</span></summary>
+            <p>Yes. Free shipping is available on orders over $60.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>What is the return policy?</span></summary>
+            <p>30-day returns. Shoes must be in like-new condition.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>Are these shoes waterproof?</span></summary>
+            <p>Some models are water-resistant. Look for the “Waterproof” badge in product cards.</p>
+          </details>
+          <details class="faq-item">
+            <summary><span>How long is the warranty?</span></summary>
+            <p>Limited warranty for 1 year from the purchase date.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter" id="newsletter">
+      <div class="container newsletter-wrap reveal">
+        <div class="newsletter-left">
+          <h2>Stay Updated</h2>
+          <p>Get early access to new drops, exclusive deals, and training tips.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input id="newsletterEmail" type="email" placeholder="Enter your email" required />
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-left reveal">
+          <h2>Contact Us</h2>
+          <p class="muted">Questions about sizing, shipping, or returns? We reply fast.</p>
+          <div class="contact-info">
+            <div class="ci"><i class="fa-solid fa-location-dot"></i><div><strong>Address</strong><span>22 Runner Street, Sport City</span></div></div>
+            <div class="ci"><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><span>support@runkicks.com</span></div></div>
+            <div class="ci"><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><span>+1 (555) 014-8890</span></div></div>
+            <div class="ci"><i class="fa-solid fa-clock"></i><div><strong>Working Hours</strong><span>Mon-Sat: 9AM - 7PM</span></div></div>
+          </div>
+          <div class="social">
+            <a class="icon-btn" href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="icon-btn" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="icon-btn" href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a class="icon-btn" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal">
+          <div class="contact-card glass">
+            <div class="pill pill-soft"><i class="fa-regular fa-message"></i> Quick Message</div>
+            <h3>Send a message</h3>
+            <form id="contactForm" class="form">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input type="email" name="email" placeholder="Your email" required />
+              <textarea name="message" placeholder="How can we help?" rows="5" required></textarea>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <p class="form-note muted" id="formNote" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand" style="gap:10px">
+          <span class="brand-mark" aria-hidden="true">●</span>
+          <span class="brand-name">RUN•KICKS</span>
+        </div>
+        <p class="muted">Premium running shoes landing page—built with HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#featured">Best Sellers</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="#new-collection">Running</a>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#sports">Sports</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Support</h4>
+        <a href="#contact">Contact</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Warranty</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-inner">
+        <div class="muted">© <span id="year"></span> RUN•KICKS. All rights reserved.</div>
+        <div class="bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="Cart" hidden>
+    <div class="drawer-head">
+      <h3>Cart</h3>
+      <button class="icon-btn" type="button" aria-label="Close cart" id="cartClose">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="drawer-body" id="cartItems">
+      <!-- JS -->
+    </div>
+    <div class="drawer-foot">
+      <div class="total-row"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary" type="button" id="checkoutBtn">Checkout</button>
+      <button class="btn btn-secondary" type="button" id="clearCartBtn">Clear</button>
+      <p class="muted small">No backend—demo checkout only.</p>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
+    <i class="fa-solid fa-check"></i>
+    <span id="toastText">Added.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Responsive Personal Portfolio" />
+  <title>Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Theme Toggle (top-right) -->
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark/light mode">
+    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+  </button>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Go to Home">
+        <span class="brand-mark" aria-hidden="true"></></span>
+        <span class="brand-name">Yatendra Gupta</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <div class="hero-grid">
+        <div class="hero-content" data-reveal>
+          <div class="badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Available for Internship / Placement</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I’m <span class="text-accent">Yatendra Gupta</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            <span class="typing" id="typingText" aria-label="Typing effect">Tech Enthusiast</span>
+          </h2>
+
+          <p class="hero-desc">
+            Passionate about creating clean, responsive and accessible web experiences.
+            Skilled in HTML, CSS, JavaScript and modern frontend projects.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              Hire Me
+            </a>
+            <a class="btn btn-ghost" href="assets/My_resume.pdf" download>
+              <i class="fa-solid fa-download" aria-hidden="true"></i>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="social" aria-label="Social links">
+            <a href="https://www.linkedin.com/in/yatendra-kumar-gupta-b321a3326/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Yatendra-Gupta193" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="profile-frame">
+            <img class="profile-img" src="assets/photo.jpg" alt="Profile" loading="lazy" />
+          </div>
+
+            <div class="stat">
+              <div class="stat-value" data-stat="80">8+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value" data-stat="80">1 Year</div>
+              <div class="stat-label">Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to About">
+        <span>Scroll</span>
+        <i class="fa-solid fa-arrow-down"></i>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">About Me</h3>
+        <p class="section-subtitle">A quick overview of my background & goals.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card" data-reveal>
+          <h4>Who I am</h4>
+          <p>
+            I’m a frontend developer who loves turning ideas into fast, user-friendly interfaces.
+            I enjoy clean design, thoughtful animations and responsive layouts.
+          </p>
+          <h4>Career Objective</h4>
+          <p>
+            To contribute to real-world products by building robust web applications and continuously
+            improving my skills.
+          </p>
+        </div>
+
+        <div class="card" data-reveal>
+          <h4>Education</h4>
+          <ul class="list">
+            <li><strong>10th Standard</strong> — 2022</li>
+            <li><strong>12th Standard</strong> — 2024</li>
+            <li><strong>B.Tech (AIML)</strong> — 2024-2028</li>
+            <li><strong>GPA</strong> — 8.5 / 10</li>
+          </ul>
+
+          <h4>Interests</h4>
+          <div class="chips">
+            <span class="chip">AI / ML</span>
+            <span class="chip">Web Development</span>
+            <span class="chip">UI Design</span>
+            <span class="chip">Problem Solving</span>
+          </div>
+
+          <div class="mt-1">
+            <a class="btn btn-primary" href="assets/My_resume.pdf" download>
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section container" id="services">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Services</h3>
+        <p class="section-subtitle">What I can help you with.</p>
+      </div>
+
+      <div class="cards grid-3">
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h4>Frontend Development</h4>
+          <p>Responsive, accessible UI using modern HTML/CSS/JS patterns.</p>
+        </article>
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h4>Responsive Web Design</h4>
+          <p>Layouts that look great on desktop, tablet and mobile devices.</p>
+        </article>
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-brands fa-js"></i></div>
+          <h4>JavaScript Development</h4>
+          <p>Interactive features with clean, maintainable JavaScript.</p>
+        </article>
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+          <h4>RAG Applications</h4>
+          <p>Automated Retrieval Generation using Chunks stored in vector DB</p>
+        </article>
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h4>AI & Machine Learning</h4>
+          <p>Building models and creating lightweight AI solutions.</p>
+        </article>
+        <article class="service" data-reveal>
+          <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <h4>UI Design</h4>
+          <p>Color, typography, and UX-focused UI components.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Skills</h3>
+        <p class="section-subtitle">Animated progress bars for key technologies.</p>
+      </div>
+
+      <div class="skills" data-reveal>
+        <div class="skill">
+          <div class="skill-top"><span>HTML</span><span class="skill-percent">95%</span></div>
+          <div class="bar"><span style="--w:95%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>CSS</span><span class="skill-percent">90%</span></div>
+          <div class="bar"><span style="--w:90%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>JavaScript</span><span class="skill-percent">90%</span></div>
+          <div class="bar"><span style="--w:90%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Azure</span><span class="skill-percent">88%</span></div>
+          <div class="bar"><span style="--w:88%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Java</span><span class="skill-percent">95%</span></div>
+          <div class="bar"><span style="--w:95%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>SQL</span><span class="skill-percent">80%</span></div>
+          <div class="bar"><span style="--w:70%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-top"><span>Git & GitHub</span><span class="skill-percent">85%</span></div>
+          <div class="bar"><span style="--w:85%"></span></div>
+        </div>
+         <div class="skill">
+          <div class="skill-top"><span>Docker</span><span class="skill-percent">95%</span></div>
+          <div class="bar"><span style="--w:95%"></span></div>
+        </div>
+         <div class="skill">
+          <div class="skill-top"><span>Kubernetes</span><span class="skill-percent">90%</span></div>
+          <div class="bar"><span style="--w:90%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education + Experience -->
+    <section class="section container" id="experience">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Education & Experience</h3>
+        <p class="section-subtitle">Timeline view of my journey.</p>
+      </div>
+
+      <div class="timeline" data-reveal>
+        <div class="timeline-item">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-content">
+            <h4>Started B.Tech</h4>
+            <p>Foundation in AIML and core engineering subjects.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2025</div>
+          <div class="timeline-content">
+            <h4>Frontend Projects</h4>
+            <p>Built responsive apps and UI components with JavaScript.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-content">
+            <h4>CodSoft Internship</h4>
+            <p>Developed portfolio-style frontend projects with performance focus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Projects</h3>
+        <p class="section-subtitle">A selection of my work.</p>
+      </div>
+
+      <div class="cards grid-3">
+        <article class="project card" data-reveal>
+          <img src="assets/project1.png" alt="RAG Chatbot" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>RAG Chatbot</h4>
+            <p>RAG-based PDF Question Answering Chatbot built with Streamlit, LangChain, FAISS, and Google Gemini.
+              Upload PDFs and get context-aware answers using Retrieval-Augmented Generation (RAG)
+            </p>
+            <div class="tech">
+              <span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">langchain</span>
+              <!-- <span class="chip">google-gemini</span> -->
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/RAG_ChatBot" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card" data-reveal>
+          <img src="assets/chat.png" alt="Automated Content Localization" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>Automated Content Localization</h4>
+            <p> AI-powered Automated Content Localization Platform that supports Text Localization, Voice Localization, and Visual Localization.
+              system leverages  Text-to-Speech, and Google Gemini AI to provide context-aware content 
+            </p>
+            <div class="tech">
+              <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">google-gemini</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/Automated_Content_Localization" aria-label="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card" data-reveal>
+          <img src="assets/dashboard.png" alt="E-Commerce Sales Dashboard" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>E-Commerce Sales Dashboard</h4>
+              <p>An interactive E-Commerce Sales Dashboard built using Power BI to analyze sales performance, profit, quantity, customer insights, payment modes, and product categories.</p>
+            <div class="tech">
+              <span class="chip">Power BI</span><span class="chip">Visualization</span><span class="chip">dax-expression</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/E-Commerce_Sales_Dashboard"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card" data-reveal>
+          <img src="assets/actual.png" alt="ML House Prediction" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>ML House Prediction</h4>
+            <p>This project predicts house prices using machine learning algorithms based on housing features. It includes data preprocessing, 
+              exploratory analysis, model training, and regression techniques to generate accurate price predictions...</p>
+            <div class="tech">
+              <span class="chip">machine-learning</span><span class="chip">regression</span><span class="chip">data science</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/ML-House-Prediction"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card" data-reveal>
+          <img src="assets/bag.png" alt="AI Travel Planner" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>AI Travel Planner</h4>
+            <p>An AI-powered web application that generates personalized travel plans based on user 
+              input such as destination, budget, and trip duration.It uses LLM API integration to create detailed day-by-day itineraries 
+              including sightseeing, food recommendations, and travel tips.</p>
+            <div class="tech">
+              <span class="chip">python</span><span class="chip">api-integration</span><span class="chip">gemini-api</span><span class="chip">langchain</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/AI-Travel_Planner"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project card" data-reveal>
+          <img src="assets/snake.png" alt="Snake Game" class="project-img" loading="lazy" />
+          <div class="project-body">
+            <h4>Snake Game</h4>
+            <p>A fun Snake Game built as a learning project to improve programming and game development skills. 
+              Includes smooth movement, collision detection, and score tracking..</p>
+            <div class="tech">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JS</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn btn-ghost" href="https://github.com/Yatendra-Gupta193/Snake_Game"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section container" id="certifications">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Certifications</h3>
+        <p class="section-subtitle">Proof of learning and achievements.</p>
+      </div>
+
+      <div class="cards grid-3">
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>AI-900 Microsoft</h4>
+          <p>Fundamentals of AI and responsible AI concepts.</p>
+        </article>
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>Deloitte Technology Job Simulation</h4>
+          <p>Practical experience with real-world tasks.</p>
+        </article>
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>JPMorgan Virtual Internship</h4>
+          <p>Financial technology learning and teamwork.</p>
+        </article>
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>AZ-900</h4>
+          <p>Azure Fundamentals certification.</p>
+        </article>
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>Frontend Essentials</h4>
+          <p>HTML, CSS and JavaScript mastery notes.</p>
+        </article>
+        <article class="certificate card" data-reveal>
+          <i class="fa-solid fa-award award-icon" aria-hidden="true"></i>
+          <h4>Git & GitHub Bootcamp</h4>
+          <p>Version control and collaboration basics.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="section-head" data-reveal>
+        <h3 class="section-title">Contact</h3>
+        <p class="section-subtitle">Let’s connect. Fill the form below.</p>
+      </div>
+
+      <div class="contact-grid" data-reveal>
+        <form class="contact-form card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your Name" required minlength="2" />
+            <span class="error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+            <span class="error" id="emailError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" placeholder="Subject" required minlength="3" />
+            <span class="error" id="subjectError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required minlength="10"></textarea>
+            <span class="error" id="messageError" aria-live="polite"></span>
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            Submit
+          </button>
+
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-info card" aria-label="Contact information">
+          <h4>Get in touch</h4>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-phone"></i> <span>+91 82668 93747</span></li>
+            <li><i class="fa-solid fa-envelope"></i> <span>guptajikrish12@example.com</span></li>
+            <li><i class="fa-brands fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/yatendra-kumar-gupta-b321a3326/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><i class="fa-brands fa-github"></i> <a href="https://github.com/Yatendra-Gupta193" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> <span>(Hathras) Uttar Pradesh, India</span></li>
+          </ul>
+
+          <!-- <div class="info-banner">
+            <i class="fa-solid fa-circle-info"></i>
+            <p><strong>Tip:</strong> Replace placeholder links, images and resume path with your own.</p>
+          </div> -->
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true"></></span>
+          <span>Yatendra Gupta</span>
+        </div>
+        <p class="muted">© <span id="2026"></span>2026 . All rights reserved.</p>
+      </div>
+
+      <div>
+        <h5>Quick Links</h5>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h5>Follow</h5>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/yatendra-kumar-gupta-b321a3326/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Yatendra-Gupta193" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
